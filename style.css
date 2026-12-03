@@ -1,0 +1,83 @@
+:root {
+    --gbg-color: rgba(150, 150, 150, 0);
+    --gb-color: rgba(220, 220, 220, 0.5);
+    --colored-fc: rgba(0, 0, 0, 0.7);
+    --mountain1: url(../lofoten-mountains-3840x2160-27986.jpg);
+    --mountain2: url(../pexels-simon73-1323550.jpg);
+    --driedleafs: url(../dried-leaves-gray-blank-background.jpg);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    user-select: none;
+}
+
+body {
+    color: white;
+    font-family: sans-serif;
+    background-color: rgb(22, 22, 22);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.sidenav {
+    position: fixed;
+    left: 0;
+    width: 15%;
+    height: 100%;
+    border-right: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.4s;
+    a {
+        color: white;
+        text-decoration: none;
+    }
+
+    input {
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0);
+        border: none;
+        color: white;
+        font-size: large;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+}
+
+.tableofcontent {
+    margin: 10px auto;
+    width: 90%;
+}
+
+.container {
+    width: 85%;
+    position: absolute;
+    right: 0;
+}
+
+.subcontainer {
+    height: 100vh;
+    padding: 10px;
+    border-bottom: 0.5px solid rgba(255,255,255,0.1);
+    border-top: 0.5px solid rgba(255,255,255,0.1);
+}
+
+.tri-imageset {
+    display: grid;
+    grid-template-columns: 3fr 3fr 3fr;
+    gap: 10px;
+    height: 25rem;
+    width: 40rem;
+
+    .img {
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
